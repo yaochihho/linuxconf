@@ -1,0 +1,2 @@
+echo "print(\"Hello git\")">hello.py
+echo 192.168.23.2 ws1.lij.com>hosts
